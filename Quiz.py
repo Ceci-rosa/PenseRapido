@@ -163,7 +163,7 @@ def exibir_pergunta(app):
         frame = ctk.CTkFrame(app)
         frame.pack(fill="both", expand=True)
 
-        id_pergunta, pergunta, resposta = perguntas_atuais[indice_pergunta_atual]  # Corrigido: desempacota 3 valores
+        id_pergunta, pergunta, resposta = perguntas_atuais[indice_pergunta_atual]  
 
         label_pergunta = ctk.CTkLabel(frame, text=f"Pergunta {indice_pergunta_atual + 1}: {pergunta}", font=("Arial", 14))
         label_pergunta.pack(pady=20)
@@ -181,7 +181,7 @@ def mostrar_resposta(app):
         frame = ctk.CTkFrame(app)
         frame.pack(fill="both", expand=True)
 
-        id_pergunta, pergunta, resposta_correta = perguntas_atuais[indice_pergunta_atual]  # Corrigido: desempacota 3 valores
+        id_pergunta, pergunta, resposta_correta = perguntas_atuais[indice_pergunta_atual]  
 
         label_per = ctk.CTkLabel(frame, text=f"Pergunta {indice_pergunta_atual + 1}: {pergunta}", font=("Arial", 14))
         label_per.pack(pady=20)
